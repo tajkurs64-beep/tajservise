@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TAJ SERVICE — хизматрасониҳоро зуд ва осон пайдо кунед.">
+<title>TAJ SERVICE — Хизматрасонӣ дар як ҷо</title>
+<style>
+:root{--navy:#102b4e;--blue:#246bce;--sky:#eaf3ff;--ink:#17243a;--muted:#718096;--line:#e6ebf2;--bg:#f7f9fc;--white:#fff;--green:#16a36a;--shadow:0 12px 35px rgba(22,48,82,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-size:21px;font-weight:850;letter-spacing:-.7px}.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#246bce,#12345c);display:grid;place-items:center;color:#fff;font-weight:900}.brand span small{display:block;font-size:9px;letter-spacing:2px;color:#8190a4;margin-top:-2px}.navlinks{display:flex;align-items:center;gap:26px}.navlinks a{color:#526176;text-decoration:none;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--blue)}.nav-actions{display:flex;align-items:center;gap:10px}.btn{padding:12px 17px;border-radius:11px;font-weight:700;font-size:14px;transition:.2s}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 6px 15px #246bce2b}.btn-primary:hover{background:#1858b1;transform:translateY(-1px)}.btn-light{background:#f0f5fc;color:var(--navy)}.menu-btn{display:none;background:#f0f5fc;color:var(--navy);padding:10px;border-radius:10px;font-size:20px}
+.hero{background:radial-gradient(circle at 85% 15%,#2e75c7 0,transparent 30%),linear-gradient(115deg,#102b4e,#174d86);color:#fff;padding:76px 0 66px;overflow:hidden}.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#c9e1ff;background:#ffffff15;border:1px solid #ffffff26;padding:8px 12px;border-radius:99px;font-size:12px;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:#4de0a1}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-2px;margin:20px 0 16px;max-width:650px}.hero p{color:#d3e2f5;line-height:1.7;font-size:16px;max-width:560px;margin:0 0 28px}.searchbox{display:flex;background:#fff;padding:7px;border-radius:15px;max-width:650px;box-shadow:0 16px 40px #061b342e}.searchbox input{flex:1;min-width:0;border:0;outline:0;padding:13px 14px;color:var(--ink)}.searchbox button{padding:13px 22px;border-radius:10px;background:var(--blue);color:#fff;font-weight:750}.hero-note{font-size:12px;color:#c2d5eb;margin-top:14px}.hero-art{min-height:290px;position:relative;display:grid;place-items:center}.orbit{width:290px;height:290px;border:1px solid #ffffff35;border-radius:50%;display:grid;place-items:center;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%}.orbit:before{inset:28px}.orbit:after{inset:58px}.art-center{width:126px;height:126px;border-radius:34px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:47px;box-shadow:0 20px 50px #071b3b55;z-index:1}.float-card{position:absolute;background:#fff;color:var(--ink);padding:13px 16px;border-radius:14px;box-shadow:0 12px 35px #071b3b35;font-size:13px;font-weight:750;display:flex;align-items:center;gap:9px}.float-card span{font-size:21px}.fc1{top:20px;right:0}.fc2{bottom:25px;left:0}.fc3{top:48%;right:-22px}
+section{padding:68px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:27px}.section-head h2{margin:0 0 8px;font-size:29px;letter-spacing:-.8px;color:var(--navy)}.section-head p{margin:0;color:var(--muted);font-size:14px}.text-link{color:var(--blue);font-weight:750;text-decoration:none;font-size:14px}.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.category{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px 12px;text-align:center;transition:.2s;cursor:pointer}.category:hover,.category.active{border-color:#9cc4f7;box-shadow:var(--shadow);transform:translateY(-3px)}.cat-icon{width:54px;height:54px;border-radius:16px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin:0 auto 13px}.category strong{display:block;font-size:13px;color:var(--navy)}.category small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+.filterbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.filterbar select,.filterbar input{border:1px solid var(--line);background:#fff;padding:11px 13px;border-radius:10px;color:#536278;outline:none}.filterbar input{flex:1;min-width:190px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s}.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.service-cover{height:135px;background:linear-gradient(135deg,#dcecff,#f1f6ff);display:flex;align-items:center;justify-content:center;font-size:52px;position:relative}.service-cover .tag{position:absolute;top:13px;left:13px;background:#fff;padding:6px 9px;border-radius:7px;font-size:10px;font-weight:800;color:var(--green)}.service-body{padding:17px}.service-body h3{font-size:16px;margin:0 0 8px;color:var(--navy)}.service-meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px;margin:10px 0 15px}.provider{display:flex;align-items:center;gap:9px;border-top:1px solid var(--line);padding-top:13px}.avatar{width:34px;height:34px;border-radius:50%;background:#e9f1fc;display:grid;place-items:center;font-size:16px}.provider-info{flex:1}.provider-info b{display:block;font-size:12px}.provider-info small{color:var(--muted);font-size:10px}.rating{font-size:12px;color:#d9941b;font-weight:800}.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.price{font-size:15px;font-weight:850;color:var(--navy)}.price small{font-size:10px;color:var(--muted);font-weight:500}
+.how{background:#fff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:24px;border:1px solid var(--line);border-radius:17px}.step-num{width:40px;height:40px;border-radius:12px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font-weight:850}.step h3{font-size:16px;color:var(--navy);margin:16px 0 8px}.step p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}
+.cta{background:linear-gradient(110deg,#12345c,#246bce);border-radius:22px;padding:38px 42px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{font-size:26px;margin:0 0 8px}.cta p{margin:0;color:#d5e5f8;font-size:14px}.cta .btn{background:#fff;color:var(--navy);white-space:nowrap}
+footer{background:#0c203a;color:#d3dfed;padding:45px 0 20px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}.footer-brand p{color:#9fb0c5;font-size:13px;line-height:1.7;max-width:280px}.footer-col b{display:block;color:#fff;margin-bottom:14px;font-size:13px}.footer-col a{display:block;color:#aebdd0;text-decoration:none;font-size:12px;margin:10px 0}.copyright{border-top:1px solid #ffffff1c;margin-top:30px;padding-top:18px;color:#8fa2ba;font-size:11px;display:flex;justify-content:space-between}
+.modal-backdrop{position:fixed;inset:0;background:#07182dcc;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal-backdrop.show{display:flex}.modal{background:#fff;width:min(520px,100%);border-radius:20px;padding:26px;max-height:90vh;overflow:auto;box-shadow:0 25px 70px #06162b55}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-head h2{font-size:22px;color:var(--navy);margin:0}.close{background:#f0f3f8;border-radius:9px;padding:8px 11px;font-size:18px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:13px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:750;color:#45546a}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;outline:none;background:#fbfcfe}.field textarea{min-height:85px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#83b5f1}.notice{font-size:11px;color:var(--muted);line-height:1.5;margin:12px 0}.empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:#fff;border:1px dashed #cbd5e1;border-radius:14px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#102b4e;color:#fff;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.navlinks{gap:14px}.categories{grid-template-columns:repeat(3,1fr)}.hero-inner{grid-template-columns:1fr .7fr}.services{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.container{width:min(100% - 28px,1160px)}.nav{height:66px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-actions .btn{display:none}.menu-btn{display:block}.hero{padding:52px 0 46px}.hero-inner{grid-template-columns:1fr}.hero-art{display:none}.hero h1{letter-spacing:-1.3px}.searchbox{gap:4px}.searchbox input{padding:11px 8px;font-size:13px}.searchbox button{padding:11px 13px;font-size:12px}.section-head{align-items:start;flex-direction:column}.categories{grid-template-columns:repeat(2,1fr);gap:10px}.category{padding:16px 8px}.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.cta{padding:27px 22px;align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr}.copyright{gap:10px;flex-direction:column}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:52px 0}}
+
+/* Polished motion system */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(2deg)}}
+@keyframes orbitPulse{0%,100%{box-shadow:0 0 0 0 #8fc4ff18}50%{box-shadow:0 0 0 18px #8fc4ff08}}
+@keyframes shine{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+.hero .eyebrow,.hero h1,.hero p,.searchbox,.hero-note{animation:fadeUp .75s both}
+.hero h1{animation-delay:.08s}.hero p{animation-delay:.16s}.searchbox{animation-delay:.24s}.hero-note{animation-delay:.32s}
+.orbit{animation:orbitPulse 4s ease-in-out infinite}
+.float-card{animation:drift 4.5s ease-in-out infinite}
+.fc2{animation-delay:.7s}.fc3{animation-delay:1.3s}
+.category,.service-card,.step{will-change:transform;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.service-card{animation:fadeUp .55s both}.service-card:nth-child(2){animation-delay:.06s}.service-card:nth-child(3){animation-delay:.12s}
+.category:hover,.service-card:hover,.step:hover{transform:translateY(-7px);box-shadow:0 18px 42px rgba(22,48,82,.12)}
+.btn{transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(36,107,206,.18)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.modal-backdrop.show .modal{animation:fadeUp .28s ease both}
+.brand-mark{background-size:200% 200%;animation:shine 6s linear infinite}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#"><span class="brand-mark">T</span><span>TAJ SERVICE<small>ХИЗМАТРАСОНӢ ДАР ЯК ҶО</small></span></a>
+  <nav class="navlinks" id="navlinks"><a href="#categories">Категорияҳо</a><a href="#services">Хизматрасониҳо</a><a href="#how">Чӣ тавр кор мекунад</a><a href="#footer">Тамос</a></nav>
+  <div class="nav-actions"><select id="languageSelect" aria-label="Language" onchange="setLanguage(this.value)" style="border:1px solid var(--line);background:#fff;padding:10px;border-radius:10px;color:var(--navy);font-weight:700"><option value="tg">🇹🇯 ТҶ</option><option value="ru">🇷🇺 RU</option><option value="en">🇬🇧 EN</option></select><button class="btn btn-light" onclick="openModal('loginModal')">Ворид шудан</button><button class="btn btn-primary" onclick="openModal('registerModal')">Бақайдгирӣ</button><button class="btn btn-primary" onclick="openModal('postModal')">+ Эълон гузоштан</button><button class="menu-btn" onclick="toggleMenu()" aria-label="Меню">☰</button></div>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="container hero-inner">
+  <div><div class="eyebrow"><span class="dot"></span> Платформаи хизматрасониҳои маҳаллӣ ва байналмилалӣ</div>
+   <h1>Хизматрасонии лозимаро <span style="color:#8fc4ff">зуд пайдо кун</span></h1>
+   <p>Усто, мутахассис ё хизматрасонии дилхоҳатро дар як ҷо пайдо кун. Бо мутахассисон мустақиман тамос гир ва вақти худро сарфа намо.</p>
+   <div class="searchbox"><input id="heroSearch" placeholder="Масалан: барқчӣ, тарҷумон, дизайн..." onkeydown="if(event.key==='Enter')searchServices()"><button onclick="searchServices()">Ҷустуҷӯ ↗</button></div>
+   <div class="hero-note">✓ Ҷустуҷӯи осон &nbsp; ✓ Категорияҳои гуногун &nbsp; ✓ Тамоси мустақим</div>
+  </div>
+  <div class="hero-art"><div class="orbit"><div class="art-center">✦</div><div class="float-card fc1"><span>🔧</span> Устои боэътимод</div><div class="float-card fc2"><span>🚗</span> Хизматрасонии зуд</div><div class="float-card fc3"><span>💻</span> Онлайн</div></div></div>
+ </div>
+</section>
+<section id="categories"><div class="container">
+ <div class="section-head"><div><h2>Категорияҳои хизматрасонӣ</h2><p>Самти лозимаро интихоб намо.</p></div><a class="text-link" href="#services">Ҳамаи хизматҳо →</a></div>
+ <div class="categories" id="categoryGrid">
+  <div class="category" data-cat="Таъмири хона" onclick="filterCategory(this)"><div class="cat-icon">🛠️</div><strong>Таъмири хона</strong><small>Усто, барқчӣ, сантехник</small></div>
+  <div class="category" data-cat="Нақлиёт" onclick="filterCategory(this)"><div class="cat-icon">🚘</div><strong>Нақлиёт</strong><small>Таксӣ, боркашонӣ</small></div>
+  <div class="category" data-cat="Технология" onclick="filterCategory(this)"><div class="cat-icon">💻</div><strong>Технология</strong><small>Компютер, телефон, сайт</small></div>
+  <div class="category" data-cat="Тарроҳӣ ва медиа" onclick="filterCategory(this)"><div class="cat-icon">🎨</div><strong>Тарроҳӣ ва медиа</strong><small>Дизайн, сурат, видео</small></div>
+  <div class="category" data-cat="Тозакунӣ" onclick="filterCategory(this)"><div class="cat-icon">🧹</div><strong>Тозакунӣ</strong><small>Хона ва қолин</small></div>
+  <div class="category" data-cat="Омӯзиш" onclick="filterCategory(this)"><div class="cat-icon">📚</div><strong>Омӯзиш</strong><small>Забон ва дарсҳои хусусӣ</small></div>
+ </div>
+</div></section>
+<section id="services" style="padding-top:15px"><div class="container">
+ <div class="section-head"><div><h2>Хизматрасониҳои пешниҳодшуда</h2><p>Намунаҳои эълонҳо барои намоиши имкониятҳои платформа.</p></div><button class="btn btn-primary" onclick="openModal('postModal')">+ Хизмат илова кун</button></div>
+ <div class="filterbar"><input id="serviceSearch" placeholder="Ҷустуҷӯи хизматрасонӣ..." oninput="renderServices()"><select id="cityFilter" onchange="renderServices()"><option value="">Ҳамаи шаҳрҳо</option><option>Душанбе</option><option>Хуҷанд</option><option>Бохтар</option><option>Кӯлоб</option><option>Берлин</option><option>Москва</option></select><select id="catFilter" onchange="renderServices()"><option value="">Ҳамаи категорияҳо</option><option>Таъмири хона</option><option>Нақлиёт</option><option>Технология</option><option>Тарроҳӣ ва медиа</option><option>Тозакунӣ</option><option>Омӯзиш</option></select></div>
+ <div class="services" id="serviceGrid"></div>
+</div></section>
+<section class="how" id="how"><div class="container">
+ <div class="section-head"><div><h2>Чӣ тавр кор мекунад?</h2><p>Се қадами одӣ барои пайдо кардани хизматрасонӣ.</p></div></div>
+ <div class="steps"><div class="step"><div class="step-num">01</div><h3>Хизматро ҷустуҷӯ кун</h3><p>Категория ё номи хизматрасониро интихоб карда, шаҳрро муайян намо.</p></div><div class="step"><div class="step-num">02</div><h3>Мутахассисро интихоб кун</h3><p>Маълумоти эълонро бин ва бо пешниҳодкунандаи хизмат тамос гир.</p></div><div class="step"><div class="step-num">03</div><h3>Фармоишро мувофиқа кун</h3><p>Нарх, вақт ва шартҳоро мустақиман бо мутахассис мувофиқа намо.</p></div></div>
+</div></section>
+<section><div class="container"><div class="cta"><div><h2>Хизматрасонӣ пешниҳод мекунӣ?</h2><p>Эълон гузор ва муштариёни нав пайдо кун.</p></div><button class="btn" onclick="openModal('postModal')">Эълони ройгон гузоштан →</button></div></div></section>
+</main>
+<footer id="footer"><div class="container"><div class="footer-grid">
+ <div class="footer-brand"><a class="brand" href="#" style="color:#fff"><span class="brand-mark">T</span>TAJ SERVICE</a><p>Платформа барои пайдо кардан ва пешниҳод кардани хизматрасониҳо дар Тоҷикистон ва дигар кишварҳо.</p></div>
+ <div class="footer-col"><b>Платформа</b><a href="#categories">Категорияҳо</a><a href="#services">Хизматрасониҳо</a><a href="#how">Чӣ тавр кор мекунад</a></div>
+ <div class="footer-col"><b>Барои мутахассисон</b><a href="#" onclick="openModal('postModal');return false">Эълон гузоштан</a><a href="#" onclick="openModal('loginModal');return false">Ҳисоби корбар</a></div>
+ <div class="footer-col"><b>Маълумот</b><a href="mailto:info@tajservice.example">info@tajservice.example</a><a href="#">Қоидаҳои истифода</a><a href="#">Махфият</a></div>
+ </div><div class="copyright"><span>© 2026 TAJ SERVICE. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</span><span>Сохта шудааст барои осон кардани зиндагӣ.</span></div></div></footer>
+<div class="modal-backdrop" id="postModal" onclick="backdropClose(event,'postModal')"><div class="modal"><div class="modal-head"><h2>Эълони хизматрасонӣ</h2><button class="close" onclick="closeModal('postModal')">×</button></div>
+<form id="postForm"><div class="form-grid">
+ <div class="field full"><label>Номи хизматрасонӣ *</label><input name="title" required placeholder="Масалан: Таъмири компютер"></div>
+ <div class="field"><label>Категория *</label><select name="category" required><option value="">Интихоб кун</option><option>Таъмири хона</option><option>Нақлиёт</option><option>Технология</option><option>Тарроҳӣ ва медиа</option><option>Тозакунӣ</option><option>Омӯзиш</option></select></div>
+ <div class="field"><label>Шаҳр *</label><input name="city" required placeholder="Душанбе"></div>
+ <div class="field"><label>Нарх</label><input name="price" placeholder="Масалан: 100 сомонӣ"></div>
+ <div class="field"><label>Телефон *</label><input name="phone" required placeholder="+992 ..."></div>
+ <div class="field full"><label>Тавсифи хизмат</label><textarea name="description" placeholder="Дар бораи хизматрасонӣ маълумот навис..."></textarea></div>
+ <div class="field full"><label>Номи пешниҳодкунанда *</label><input name="provider" required placeholder="Ному насаб ё номи ширкат"></div>
+ </div><p class="notice">Эълон дар ин намуна танҳо дар ҳамин браузер намоиш дода мешавад. Барои нашри воқеӣ сервер ва пойгоҳи додаҳо лозиманд.</p><button class="btn btn-primary" style="width:100%">Илова кардани эълон</button></form>
+ </div></div>
+<div class="modal-backdrop" id="loginModal" onclick="backdropClose(event,'loginModal')"><div class="modal"><div class="modal-head"><h2>Ворид шудан</h2><button class="close" onclick="closeModal('loginModal')">×</button></div><form id="loginForm"><div class="field"><label>Рақами телефон ё почтаи электронӣ</label><input required placeholder="+992 ё email"></div><div class="field"><label>Рамз</label><input required type="password" placeholder="Рамзи худро ворид кун"></div><p class="notice">Воридшавӣ тавассути Supabase фаъол мешавад. Барои ин URL ва калиди оммавии лоиҳаро дар файл танзим кунед.</p><button class="btn btn-primary" style="width:100%">Ворид шудан</button><p class="notice" style="text-align:center">Ҳисоб надорӣ? <a href="#" onclick="closeModal('loginModal');openModal('registerModal');return false">Бақайдгирӣ</a></p></form></div></div>
+<div class="modal-backdrop" id="registerModal" onclick="backdropClose(event,'registerModal')"><div class="modal"><div class="modal-head"><h2>Бақайдгирии корбар</h2><button class="close" onclick="closeModal('registerModal')">×</button></div><form id="registerForm"><div class="form-grid"><div class="field"><label>Ном *</label><input name="firstName" required autocomplete="given-name" placeholder="Номи шумо"></div><div class="field"><label>Насаб *</label><input name="lastName" required autocomplete="family-name" placeholder="Насаб"></div><div class="field full"><label>Почтаи электронӣ *</label><input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div><div class="field full"><label>Телефон</label><input name="phone" type="tel" autocomplete="tel" placeholder="+992 ..."></div><div class="field full"><label>Парол *</label><input name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="Ҳадди ақал 8 аломат"></div><div class="field full"><label>Намуди аккаунт</label><select name="role"><option value="customer">Муштарӣ</option><option value="provider">Пешниҳодкунандаи хизматрасонӣ</option></select></div></div><p class="notice">Барои фаъол кардани бақайдгирии воқеӣ, лоиҳаи Supabase-ро пайваст кунед. То он вақт ин форма намоишӣ мемонад.</p><button class="btn btn-primary" style="width:100%">Сохтани аккаунт</button><p class="notice" style="text-align:center">Аллакай аккаунт дорӣ? <a href="#" onclick="closeModal('registerModal');openModal('loginModal');return false">Ворид шав</a></p></form></div></div><div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// Барои фаъол кардани сабти номи воқеӣ, URL ва anon key-и Supabase-ро ворид кунед.
+const SUPABASE_URL = "YOUR_SUPABASE_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+let supabaseClient = null;
+if (window.supabase && SUPABASE_URL.startsWith("https://") && SUPABASE_ANON_KEY !== "YOUR_SUPABASE_ANON_KEY") { supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); }
+const initialServices=[
+ {title:"Таъмири барқ ва ноқилҳо",category:"Таъмири хона",city:"Душанбе",price:"Аз 80 сомонӣ",provider:"Устои касбӣ",icon:"⚡",rating:"4.9",tag:"Маъмул"},
+ {title:"Таъмири ноутбук ва компютер",category:"Технология",city:"Хуҷанд",price:"Аз 50 сомонӣ",provider:"Маркази IT",icon:"💻",rating:"4.8",tag:"Онлайн"},
+ {title:"Тарроҳии логотип ва баннер",category:"Тарроҳӣ ва медиа",city:"Душанбе",price:"Аз 150 сомонӣ",provider:"Дизайн студия",icon:"🎨",rating:"5.0",tag:"Интихоби хуб"},
+ {title:"Боркашонӣ ва кӯчонидан",category:"Нақлиёт",city:"Бохтар",price:"Мувофиқа мешавад",provider:"Хизматрасонии боркашонӣ",icon:"🚚",rating:"4.7",tag:"Зуд"},
+ {title:"Тозакунии хона",category:"Тозакунӣ",city:"Душанбе",price:"Аз 120 сомонӣ",provider:"Гурӯҳи тозакунӣ",icon:"🧹",rating:"4.9",tag:"Маъмул"},
+ {title:"Дарси забони англисӣ",category:"Омӯзиш",city:"Берлин",price:"Аз 10 €",provider:"Омӯзгори хусусӣ",icon:"📚",rating:"5.0",tag:"Онлайн"}
+];
+let services=[...initialServices];
+function renderServices(){const q=(document.getElementById('serviceSearch').value||'').toLowerCase();const city=document.getElementById('cityFilter').value;const cat=document.getElementById('catFilter').value;const list=services.filter(s=>(s.title+' '+s.provider+' '+s.category+' '+s.city).toLowerCase().includes(q)&&(!city||s.city===city)&&(!cat||s.category===cat));const grid=document.getElementById('serviceGrid');if(!list.length){grid.innerHTML='<div class="empty">'+tr('Хизматрасонӣ ёфт нашуд. Ҷустуҷӯро тағйир деҳ ё эълони нав гузор.')+'</div>';return}grid.innerHTML=list.map((s,i)=>`<article class="service-card"><div class="service-cover"><span class="tag">${escapeHtml(tr(s.tag||'Нав'))}</span>${s.icon||'✨'}</div><div class="service-body"><h3>${escapeHtml(tr(s.title))}</h3><div class="service-meta"><span>📍 ${escapeHtml(s.city)}</span><span>${escapeHtml(tr(s.category))}</span></div><div class="provider"><div class="avatar">👤</div><div class="provider-info"><b>${escapeHtml(tr(s.provider))}</b><small>${tr('Пешниҳодкунандаи хизмат')}</small></div><div class="rating">★ ${escapeHtml(tr(s.rating||'Нав'))}</div></div><div class="card-bottom"><div class="price">${escapeHtml(tr(s.price||'Мувофиқа'))} <small></small></div><button class="btn btn-light" onclick="contactService(${services.indexOf(s)})">${tr('Тамос')}</button></div></div></article>`).join('')}
+function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function searchServices(){document.getElementById('serviceSearch').value=document.getElementById('heroSearch').value;renderServices();document.getElementById('services').scrollIntoView({behavior:'smooth'})}
+function filterCategory(el){document.querySelectorAll('.category').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('catFilter').value=el.dataset.cat;renderServices();document.getElementById('services').scrollIntoView({behavior:'smooth'})}
+function openModal(id){document.getElementById(id).classList.add('show');document.body.style.overflow='hidden'}
+function closeModal(id){document.getElementById(id).classList.remove('show');document.body.style.overflow=''}
+function backdropClose(e,id){if(e.target.id===id)closeModal(id)}
+function toast(msg){const t=document.getElementById('toast');t.textContent=tr(msg);t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800)}
+function contactService(i){const s=services[i];toast(currentLang==='ru'?'Чтобы связаться с '+tr(s.provider)+', запросите номер телефона в объявлении.':currentLang==='en'?'To contact '+tr(s.provider)+', request the phone number from the listing.':'Барои тамос бо '+s.provider+' рақами телефонро аз эълон талаб намо.')}
+function toggleMenu(){document.getElementById('navlinks').classList.toggle('open')}
+document.getElementById('postForm').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target).entries());services.unshift({title:d.title,category:d.category,city:d.city,price:d.price||'Мувофиқа мешавад',provider:d.provider,icon:'✨',rating:'Нав',tag:'Эълони нав',description:d.description,phone:d.phone});renderServices();e.target.reset();closeModal('postModal');toast('Эълон ба рӯйхати намоишӣ илова шуд!');document.getElementById('services').scrollIntoView({behavior:'smooth'})});
+document.getElementById('loginForm').addEventListener('submit',async e=>{e.preventDefault();if(!supabaseClient){toast('Аввал Supabase-ро пайваст кунед. Дастур дар README.');return}const inputs=e.target.querySelectorAll('input');const email=inputs[0].value;const password=inputs[1].value;const {error}=await supabaseClient.auth.signInWithPassword({email,password});if(error){toast(error.message);return}closeModal('loginModal');toast('Шумо бомуваффақият ворид шудед!')});
+document.getElementById('registerForm').addEventListener('submit',async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target).entries());if(!supabaseClient){toast('Аввал Supabase-ро пайваст кунед. Дастур дар README.');return}const {data,error}=await supabaseClient.auth.signUp({email:d.email,password:d.password,options:{data:{first_name:d.firstName,last_name:d.lastName,phone:d.phone,role:d.role}}});if(error){toast(error.message);return}closeModal('registerModal');e.target.reset();toast('Бақайдгирӣ анҷом ёфт. Почтаи худро тасдиқ кунед.')});
+
+const translations = {
+  ru: {
+    "ХИЗМАТРАСОНӢ ДАР ЯК ҶО":"УСЛУГИ В ОДНОМ МЕСТЕ",
+    "Категорияҳо":"Категории","Хизматрасониҳо":"Услуги","Чӣ тавр кор мекунад":"Как это работает","Тамос":"Контакты",
+    "Ворид шудан":"Войти","Бақайдгирӣ":"Регистрация","Эълон гузоштан":"Разместить объявление","+ Эълон гузоштан":"+ Разместить объявление","Ҳисоби корбар":"Аккаунт пользователя",
+    "Платформаи хизматрасониҳои маҳаллӣ ва байналмилалӣ":"Платформа местных и международных услуг",
+    "Хизматрасонии лозимаро":"Нужную услугу","зуд пайдо кун":"найдите быстро",
+    "Усто, мутахассис ё хизматрасонии дилхоҳатро дар як ҷо пайдо кун. Бо мутахассисон мустақиман тамос гир ва вақти худро сарфа намо.":"Найдите мастера, специалиста или нужную услугу в одном месте. Свяжитесь напрямую и сэкономьте время.",
+    "Масалан: барқчӣ, тарҷумон, дизайн...":"Например: электрик, переводчик, дизайн...",
+    "Ҷустуҷӯ ↗":"Найти ↗","Ҷустуҷӯи осон":"Простой поиск","Категорияҳои гуногун":"Разные категории","Тамоси мустақим":"Прямая связь",
+    "Устои боэътимод":"Надёжный мастер","Хизматрасонии зуд":"Быстрые услуги","Онлайн":"Онлайн",
+    "Категорияҳои хизматрасонӣ":"Категории услуг","Самти лозимаро интихоб намо.":"Выберите нужное направление.",
+    "Ҳамаи хизматҳо →":"Все услуги →","Таъмири хона":"Ремонт дома","Усто, барқчӣ, сантехник":"Мастер, электрик, сантехник",
+    "Нақлиёт":"Транспорт","Таксӣ, боркашонӣ":"Такси, грузоперевозки","Технология":"Технологии","Компютер, телефон, сайт":"Компьютеры, телефоны, сайты",
+    "Тарроҳӣ ва медиа":"Дизайн и медиа","Дизайн, сурат, видео":"Дизайн, фото, видео","Тозакунӣ":"Уборка","Хона ва қолин":"Дом и ковры",
+    "Омӯзиш":"Обучение","Забон ва дарсҳои хусусӣ":"Языки и частные уроки",
+    "Хизматрасониҳои пешниҳодшуда":"Популярные услуги","Намунаҳои эълонҳо барои намоиши имкониятҳои платформа.":"Примеры объявлений для демонстрации платформы.",
+    "Хизмат илова кун":"Добавить услугу","Ҷустуҷӯи хизматрасонӣ...":"Поиск услуг...","Ҳамаи шаҳрҳо":"Все города","Ҳамаи категорияҳо":"Все категории",
+    "Чӣ тавр кор мекунад?":"Как это работает?","Се қадами одӣ барои пайдо кардани хизматрасонӣ.":"Три простых шага для поиска услуги.",
+    "Хизматро ҷустуҷӯ кун":"Найдите услугу","Категория ё номи хизматрасониро интихоб карда, шаҳрро муайян намо.":"Выберите категорию или название услуги и укажите город.",
+    "Мутахассисро интихоб кун":"Выберите специалиста","Маълумоти эълонро бин ва бо пешниҳодкунандаи хизмат тамос гир.":"Посмотрите объявление и свяжитесь с исполнителем.",
+    "Фармоишро мувофиқа кун":"Согласуйте заказ","Нарх, вақт ва шартҳоро мустақиман бо мутахассис мувофиқа намо.":"Обсудите цену, время и условия напрямую со специалистом.",
+    "Хизматрасонӣ пешниҳод мекунӣ?":"Предлагаете услуги?","Эълон гузор ва муштариёни нав пайдо кун.":"Разместите объявление и найдите новых клиентов.",
+    "Эълони ройгон гузоштан →":"Разместить бесплатно →","Платформа":"Платформа","Барои мутахассисон":"Для специалистов","Маълумот":"Информация",
+    "Қоидаҳои истифода":"Правила использования","Махфият":"Конфиденциальность",
+    "© 2026 TAJ SERVICE. Ҳамаи ҳуқуқҳо ҳифз шудаанд.":"© 2026 TAJ SERVICE. Все права защищены.",
+    "Сохта шудааст барои осон кардани зиндагӣ.":"Создано, чтобы сделать жизнь проще.",
+    "Платформа барои пайдо кардан ва пешниҳод кардани хизматрасониҳо дар Тоҷикистон ва дигар кишварҳо.":"Платформа для поиска и предложения услуг в Таджикистане и других странах.",
+    "Эълони хизматрасонӣ":"Объявление об услуге","Номи хизматрасонӣ *":"Название услуги *","Категория *":"Категория *",
+    "Интихоб кун":"Выберите","Шаҳр *":"Город *","Нарх":"Цена","Телефон *":"Телефон *","Тавсифи хизмат":"Описание услуги",
+    "Номи пешниҳодкунанда *":"Имя исполнителя *","Масалан: Таъмири компютер":"Например: ремонт компьютера",
+    "Масалан: 100 сомонӣ":"Например: 100 сомони","Дар бораи хизматрасонӣ маълумот навис...":"Опишите вашу услугу...",
+    "Ному насаб ё номи ширкат":"Имя, фамилия или название компании",
+    "Эълон дар ин намуна танҳо дар ҳамин браузер намоиш дода мешавад. Барои нашри воқеӣ сервер ва пойгоҳи додаҳо лозиманд.":"В этой демонстрационной версии объявление отображается только в этом браузере. Для публикации необходимы сервер и база данных.",
+    "Илова кардани эълон":"Добавить объявление","Рақами телефон ё почтаи электронӣ":"Номер телефона или электронная почта",
+    "Рамз":"Пароль","Рамзи худро ворид кун":"Введите пароль",
+    "Воридшавӣ тавассути Supabase фаъол мешавад. Барои ин URL ва калиди оммавии лоиҳаро дар файл танзим кунед.":"Вход работает через Supabase. Для этого укажите URL проекта и публичный ключ в файле.",
+    "Ҳисоб надорӣ?":"Нет аккаунта?","Бақайдгирии корбар":"Регистрация пользователя","Ном *":"Имя *","Насаб *":"Фамилия *",
+    "Почтаи электронӣ *":"Электронная почта *","Телефон":"Телефон","Парол *":"Пароль *","Номи шумо":"Ваше имя","Насаб":"Фамилия",
+    "Ҳадди ақал 8 аломат":"Не менее 8 символов","Намуди аккаунт":"Тип аккаунта","Муштарӣ":"Клиент",
+    "Пешниҳодкунандаи хизматрасонӣ":"Исполнитель услуг",
+    "Барои фаъол кардани бақайдгирии воқеӣ, лоиҳаи Supabase-ро пайваст кунед. То он вақт ин форма намоишӣ мемонад.":"Чтобы включить настоящую регистрацию, подключите проект Supabase. До этого форма работает в демонстрационном режиме.",
+    "Сохтани аккаунт":"Создать аккаунт","Аллакай аккаунт дорӣ?":"Уже есть аккаунт?","Ворид шав":"Войти",
+    "Таъмири барқ ва ноқилҳо":"Ремонт электрики и проводки","Таъмири ноутбук ва компютер":"Ремонт ноутбуков и компьютеров",
+    "Тарроҳии логотип ва баннер":"Дизайн логотипов и баннеров","Боркашонӣ ва кӯчонидан":"Грузоперевозки и переезды",
+    "Тозакунии хона":"Уборка дома","Дарси забони англисӣ":"Уроки английского языка",
+    "Устои касбӣ":"Профессиональный мастер","Маркази IT":"IT-центр","Дизайн студия":"Дизайн-студия",
+    "Хизматрасонии боркашонӣ":"Служба грузоперевозок","Гурӯҳи тозакунӣ":"Клининговая команда","Омӯзгори хусусӣ":"Частный преподаватель",
+    "Пешниҳодкунандаи хизмат":"Исполнитель услуг","Мувофиқа мешавад":"Договорная","Мувофиқа":"Договорная","Аз 80 сомонӣ":"От 80 сомони",
+    "Аз 50 сомонӣ":"От 50 сомони","Аз 150 сомонӣ":"От 150 сомони","Аз 120 сомонӣ":"От 120 сомони","Аз 10 €":"От 10 €",
+    "Маъмул":"Популярное","Онлайн":"Онлайн","Интихоби хуб":"Хороший выбор","Зуд":"Быстро","Нав":"Новое",
+    "Хизматрасонӣ ёфт нашуд. Ҷустуҷӯро тағйир деҳ ё эълони нав гузор.":"Услуги не найдены. Измените поиск или разместите новое объявление.",
+    "Тамос":"Связаться","Барои тамос бо ":"Чтобы связаться с "," рақами телефонро аз эълон талаб намо.":" запросите номер телефона в объявлении.",
+    "Барои тамос бо рақами телефонро аз эълон талаб намо.":"Запросите номер телефона в объявлении.",
+    "Аввал Supabase-ро пайваст кунед. Дастур дар README.":"Сначала подключите Supabase. Инструкция находится в README.",
+    "Шумо бомуваффақият ворид шудед!":"Вы успешно вошли!","Бақайдгирӣ анҷом ёфт. Почтаи худро тасдиқ кунед.":"Регистрация завершена. Подтвердите электронную почту.",
+    "Эълон ба рӯйхати намоишӣ илова шуд!":"Объявление добавлено в демонстрационный список!"
+  },
+  en: {
+    "ХИЗМАТРАСОНӢ ДАР ЯК ҶО":"SERVICES IN ONE PLACE",
+    "Категорияҳо":"Categories","Хизматрасониҳо":"Services","Чӣ тавр кор мекунад":"How it works","Тамос":"Contact",
+    "Ворид шудан":"Log in","Бақайдгирӣ":"Sign up","Эълон гузоштан":"Post a listing","+ Эълон гузоштан":"+ Post a listing","Ҳисоби корбар":"User account",
+    "Платформаи хизматрасониҳои маҳаллӣ ва байналмилалӣ":"Local and international services platform",
+    "Хизматрасонии лозимаро":"Find the service","зуд пайдо кун":"you need, fast",
+    "Усто, мутахассис ё хизматрасонии дилхоҳатро дар як ҷо пайдо кун. Бо мутахассисон мустақиман тамос гир ва вақти худро сарфа намо.":"Find a skilled professional or the service you need in one place. Contact providers directly and save time.",
+    "Масалан: барқчӣ, тарҷумон, дизайн...":"E.g. electrician, translator, design...",
+    "Ҷустуҷӯ ↗":"Search ↗","Ҷустуҷӯи осон":"Easy search","Категорияҳои гуногун":"Multiple categories","Тамоси мустақим":"Direct contact",
+    "Устои боэътимод":"Trusted professionals","Хизматрасонии зуд":"Fast service","Онлайн":"Online",
+    "Категорияҳои хизматрасонӣ":"Service categories","Самти лозимаро интихоб намо.":"Choose the service you need.",
+    "Ҳамаи хизматҳо →":"All services →","Таъмири хона":"Home repair","Усто, барқчӣ, сантехник":"Handyman, electrician, plumber",
+    "Нақлиёт":"Transport","Таксӣ, боркашонӣ":"Taxi, freight","Технология":"Technology","Компютер, телефон, сайт":"Computers, phones, websites",
+    "Тарроҳӣ ва медиа":"Design & media","Дизайн, сурат, видео":"Design, photography, video","Тозакунӣ":"Cleaning","Хона ва қолин":"Home and carpets",
+    "Омӯзиш":"Education","Забон ва дарсҳои хусусӣ":"Languages and private lessons",
+    "Хизматрасониҳои пешниҳодшуда":"Featured services","Намунаҳои эълонҳо барои намоиши имкониятҳои платформа.":"Sample listings showcasing the platform.",
+    "Хизмат илова кун":"Add a service","Ҷустуҷӯи хизматрасонӣ...":"Search services...","Ҳамаи шаҳрҳо":"All cities","Ҳамаи категорияҳо":"All categories",
+    "Чӣ тавр кор мекунад?":"How does it work?","Се қадами одӣ барои пайдо кардани хизматрасонӣ.":"Three easy steps to find a service.",
+    "Хизматро ҷустуҷӯ кун":"Find a service","Категория ё номи хизматрасониро интихоб карда, шаҳрро муайян намо.":"Choose a category or service name and select a city.",
+    "Мутахассисро интихоб кун":"Choose a professional","Маълумоти эълонро бин ва бо пешниҳодкунандаи хизмат тамос гир.":"Review the listing and contact the service provider.",
+    "Фармоишро мувофиқа кун":"Agree on the details","Нарх, вақт ва шартҳоро мустақиман бо мутахассис мувофиқа намо.":"Agree on the price, time and terms directly with the professional.",
+    "Хизматрасонӣ пешниҳод мекунӣ?":"Are you a service provider?","Эълон гузор ва муштариёни нав пайдо кун.":"Post a listing and reach new customers.",
+    "Эълони ройгон гузоштан →":"Post for free →","Платформа":"Platform","Барои мутахассисон":"For professionals","Маълумот":"Information",
+    "Қоидаҳои истифода":"Terms of use","Махфият":"Privacy",
+    "© 2026 TAJ SERVICE. Ҳамаи ҳуқуқҳо ҳифз шудаанд.":"© 2026 TAJ SERVICE. All rights reserved.",
+    "Сохта шудааст барои осон кардани зиндагӣ.":"Built to make life easier.",
+    "Платформа барои пайдо кардан ва пешниҳод кардани хизматрасониҳо дар Тоҷикистон ва дигар кишварҳо.":"A platform to find and offer services in Tajikistan and other countries.",
+    "Эълони хизматрасонӣ":"Service listing","Номи хизматрасонӣ *":"Service name *","Категория *":"Category *",
+    "Интихоб кун":"Choose","Шаҳр *":"City *","Нарх":"Price","Телефон *":"Phone *","Тавсифи хизмат":"Service description",
+    "Номи пешниҳодкунанда *":"Provider name *","Масалан: Таъмири компютер":"E.g. computer repair",
+    "Масалан: 100 сомонӣ":"E.g. 100 somoni","Дар бораи хизматрасонӣ маълумот навис...":"Describe your service...",
+    "Ному насаб ё номи ширкат":"Full name or company name",
+    "Эълон дар ин намуна танҳо дар ҳамин браузер намоиш дода мешавад. Барои нашри воқеӣ сервер ва пойгоҳи додаҳо лозиманд.":"In this demo, listings are only shown in this browser. A server and database are required for live publishing.",
+    "Илова кардани эълон":"Add listing","Рақами телефон ё почтаи электронӣ":"Phone number or email",
+    "Рамз":"Password","Рамзи худро ворид кун":"Enter your password",
+    "Воридшавӣ тавассути Supabase фаъол мешавад. Барои ин URL ва калиди оммавии лоиҳаро дар файл танзим кунед.":"Sign-in uses Supabase. Add your project URL and public key to the file.",
+    "Ҳисоб надорӣ?":"Don't have an account?","Бақайдгирии корбар":"Create an account","Ном *":"First name *","Насаб *":"Last name *",
+    "Почтаи электронӣ *":"Email address *","Телефон":"Phone","Парол *":"Password *","Номи шумо":"Your first name","Насаб":"Last name",
+    "Ҳадди ақал 8 аломат":"At least 8 characters","Намуди аккаунт":"Account type","Муштарӣ":"Customer",
+    "Пешниҳодкунандаи хизматрасонӣ":"Service provider",
+    "Барои фаъол кардани бақайдгирии воқеӣ, лоиҳаи Supabase-ро пайваст кунед. То он вақт ин форма намоишӣ мемонад.":"Connect your Supabase project to enable real registration. Until then, this form is a demo.",
+    "Сохтани аккаунт":"Create account","Аллакай аккаунт дорӣ?":"Already have an account?","Ворид шав":"Log in",
+    "Таъмири барқ ва ноқилҳо":"Electrical and wiring repair","Таъмири ноутбук ва компютер":"Laptop and computer repair",
+    "Тарроҳии логотип ва баннер":"Logo and banner design","Боркашонӣ ва кӯчонидан":"Moving and freight services",
+    "Тозакунии хона":"Home cleaning","Дарси забони англисӣ":"English lessons",
+    "Устои касбӣ":"Professional technician","Маркази IT":"IT center","Дизайн студия":"Design studio",
+    "Хизматрасонии боркашонӣ":"Freight service","Гурӯҳи тозакунӣ":"Cleaning team","Омӯзгори хусусӣ":"Private tutor",
+    "Пешниҳодкунандаи хизмат":"Service provider","Мувофиқа мешавад":"Negotiable","Мувофиқа":"Negotiable","Аз 80 сомонӣ":"From 80 TJS",
+    "Аз 50 сомонӣ":"From 50 TJS","Аз 150 сомонӣ":"From 150 TJS","Аз 120 сомонӣ":"From 120 TJS","Аз 10 €":"From €10",
+    "Маъмул":"Popular","Онлайн":"Online","Интихоби хуб":"Top pick","Зуд":"Fast","Нав":"New",
+    "Хизматрасонӣ ёфт нашуд. Ҷустуҷӯро тағйир деҳ ё эълони нав гузор.":"No services found. Change your search or post a new listing.",
+    "Тамос":"Contact","Барои тамос бо ":"To contact "," рақами телефонро аз эълон талаб намо.":" request the phone number from the listing.",
+    "Барои тамос бо рақами телефонро аз эълон талаб намо.":"Request the phone number from the listing.",
+    "Аввал Supabase-ро пайваст кунед. Дастур дар README.":"Connect Supabase first. See the README for instructions.",
+    "Шумо бомуваффақият ворид шудед!":"You have logged in successfully!","Бақайдгирӣ анҷом ёфт. Почтаи худро тасдиқ кунед.":"Registration complete. Please verify your email.",
+    "Эълон ба рӯйхати намоишӣ илова шуд!":"Listing added to the demo list!"
+  }
+};
+let currentLang = localStorage.getItem('taj-service-language') || 'tg';
+const originalTextNodes = new Map();
+function tr(value) { return (translations[currentLang] && translations[currentLang][value]) || value; }
+function setLanguage(lang) {
+  currentLang = ['tg','ru','en'].includes(lang) ? lang : 'tg';
+  localStorage.setItem('taj-service-language', currentLang);
+  document.documentElement.lang = currentLang;
+  const selector = document.getElementById('languageSelect');
+  if (selector) selector.value = currentLang;
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (node.parentElement && !node.parentElement.closest('script,style')) {
+      if (!originalTextNodes.has(node)) originalTextNodes.set(node, node.nodeValue);
+      const original = originalTextNodes.get(node);
+      const trimmed = original.trim();
+      if (trimmed) node.nodeValue = original.replace(trimmed, tr(trimmed));
+    }
+  }
+  document.querySelectorAll('option').forEach(el => {
+    if (!el.dataset.originalValue) el.dataset.originalValue = el.value;
+    el.value = el.dataset.originalValue;
+  });
+  document.querySelectorAll('[placeholder]').forEach(el => {
+    if (!el.dataset.originalPlaceholder) el.dataset.originalPlaceholder = el.getAttribute('placeholder');
+    el.setAttribute('placeholder', tr(el.dataset.originalPlaceholder));
+  });
+  document.querySelectorAll('[aria-label]').forEach(el => {
+    if (!el.dataset.originalAria) el.dataset.originalAria = el.getAttribute('aria-label');
+    el.setAttribute('aria-label', tr(el.dataset.originalAria));
+  });
+  document.title = currentLang === 'ru' ? 'TAJ SERVICE — Услуги в одном месте' :
+                   currentLang === 'en' ? 'TAJ SERVICE — Services in one place' :
+                   'TAJ SERVICE — Хизматрасонӣ дар як ҷо';
+  renderServices();
+}
+
+
+renderServices();
+document.querySelectorAll('section .section-head, .category, .service-card, .step, .cta').forEach(el=>el.classList.add('reveal'));
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+  }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+} else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
+setLanguage(currentLang);
+</script>
+</body>
+</html>
